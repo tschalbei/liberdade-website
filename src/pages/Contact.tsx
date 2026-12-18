@@ -99,7 +99,7 @@ const Contact = () => {
       <section 
         className="relative py-20"
         style={{ 
-          background: `linear-gradient(135deg, ${colors.primary}22, ${colors.accent}33)`,
+          background: 'transparent',
         }}
       >
         <div className="absolute inset-0 overflow-hidden">
@@ -111,7 +111,7 @@ const Contact = () => {
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
-            className="text-center"
+            className="text-center glass-panel px-6 py-12 md:px-14 md:py-16 max-w-5xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -128,7 +128,7 @@ const Contact = () => {
       </section>
 
       {/* Contact Form Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <motion.div
@@ -231,7 +231,7 @@ const Contact = () => {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              <div className="bg-white rounded-lg shadow-xl overflow-hidden">
+              <div className="glass-card overflow-hidden">
                 <div className="p-8">
                   {formSubmitted ? (
                     <motion.div
@@ -270,7 +270,7 @@ const Contact = () => {
                           name="name"
                           value={formData.name}
                           onChange={handleChange}
-                          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-opacity-50"
+                          className="w-full px-4 py-2 glass-input"
                           style={{ borderColor: colors.primary }}
                           required
                         />
@@ -286,7 +286,7 @@ const Contact = () => {
                           name="email"
                           value={formData.email}
                           onChange={handleChange}
-                          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-opacity-50"
+                          className="w-full px-4 py-2 glass-input"
                           style={{ borderColor: colors.primary }}
                           required
                         />
@@ -302,7 +302,7 @@ const Contact = () => {
                           name="subject"
                           value={formData.subject}
                           onChange={handleChange}
-                          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-opacity-50"
+                          className="w-full px-4 py-2 glass-input"
                           style={{ borderColor: colors.primary }}
                           required
                         />
@@ -318,7 +318,7 @@ const Contact = () => {
                           value={formData.message}
                           onChange={handleChange}
                           rows={5}
-                          className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-opacity-50"
+                          className="w-full px-4 py-2 glass-input"
                           style={{ borderColor: colors.primary }}
                           required
                         ></textarea>
@@ -353,8 +353,7 @@ const Contact = () => {
                       <button
                         type="submit"
                         disabled={isSubmitting}
-                        className="w-full px-6 py-3 rounded-md text-white font-medium shadow-lg hover:opacity-90 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
-                        style={{ backgroundColor: colors.primary }}
+                        className="btn-gradient w-full px-6 py-3 disabled:opacity-50 disabled:cursor-not-allowed"
                       >
                         {isSubmitting 
                           ? (language === 'de' ? 'Wird gesendet...' : 'Sending...') 
@@ -371,7 +370,7 @@ const Contact = () => {
       </section>
 
       {/* Map Section */}
-      <section className="py-16" style={{ backgroundColor: colors.background.lightGray }}>
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -386,7 +385,7 @@ const Contact = () => {
           </motion.div>
           
           <motion.div
-            className="rounded-lg overflow-hidden shadow-xl"
+            className="glass-frame"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -405,7 +404,7 @@ const Contact = () => {
               className="w-full h-96"
             ></iframe>
             
-            <div className="bg-white p-6 text-center">
+            <div className="p-6 text-center">
               <div 
                 className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
                 style={{ backgroundColor: `${colors.primary}33` }}

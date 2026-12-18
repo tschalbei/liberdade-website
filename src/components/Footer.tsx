@@ -7,8 +7,8 @@ const Footer = () => {
   const { language } = useLanguageStore();
 
   return (
-    <footer style={{ backgroundColor: colors.background.lightGray }} className="mt-16 py-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="mt-16 px-3 sm:px-4 pb-4">
+      <div className="glass-footer max-w-7xl mx-auto px-6 sm:px-10 py-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <motion.div
@@ -19,7 +19,10 @@ const Footer = () => {
               <span style={{ color: colors.primary }} className="text-2xl font-bold">
                 liberdade
               </span>
-              <span style={{ color: colors.accent }} className="text-2xl font-bold ml-2">
+              <span
+                className="text-2xl font-bold ml-1.5 bg-clip-text text-transparent"
+                style={{ backgroundImage: `linear-gradient(135deg, ${colors.secondary}, ${colors.accent})` }}
+              >
                 AI
               </span>
             </motion.div>
@@ -74,7 +77,7 @@ const Footer = () => {
                   +49 170 268 1111
                 </a>
               </li>
-              <li className="mt-4 pt-4 border-t border-gray-300">
+              <li className="mt-4 pt-4 border-t border-white/70">
                 <Link 
                   to="/impressum" 
                   className="text-sm text-gray-600 hover:text-gray-900 hover:underline transition-colors block mb-2"
@@ -92,7 +95,7 @@ const Footer = () => {
           </div>
         </div>
         
-        <div className="mt-8 pt-8 border-t border-gray-200">
+        <div className="mt-8 pt-8 border-t border-white/70">
           <p className="text-sm text-gray-500 text-center">
             {t('footer.copyright', language)}
           </p>

@@ -37,7 +37,7 @@ const Services = () => {
       <div className="pt-16">
       {/* Header Section */}
       <section 
-        className="relative py-20"
+        className="relative py-20 md:py-28 mx-3 sm:mx-4 mt-4 rounded-[2rem] overflow-hidden shadow-2xl"
         style={{ 
           background: `linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5))`,
           backgroundImage: `url('/images/ki_visualization.png')`,
@@ -55,7 +55,7 @@ const Services = () => {
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
-            className="text-center"
+            className="text-center glass-dark px-6 py-12 md:px-14 max-w-4xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -72,7 +72,7 @@ const Services = () => {
       </section>
 
       {/* Services Overview */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -93,7 +93,7 @@ const Services = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             {/* Service 1 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
@@ -154,7 +154,7 @@ const Services = () => {
             
             {/* Service 2 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -215,7 +215,7 @@ const Services = () => {
             
             {/* Service 3 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -276,7 +276,7 @@ const Services = () => {
             
             {/* Service 4 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
@@ -339,7 +339,7 @@ const Services = () => {
       </section>
 
       {/* Process Section */}
-      <section className="py-16" style={{ backgroundColor: colors.background.lightGray }}>
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-16"
@@ -362,7 +362,7 @@ const Services = () => {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             {/* Step 1 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6 relative"
+              className="glass-card p-6 relative"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -388,7 +388,7 @@ const Services = () => {
             
             {/* Step 2 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6 relative"
+              className="glass-card p-6 relative"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -414,7 +414,7 @@ const Services = () => {
             
             {/* Step 3 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6 relative"
+              className="glass-card p-6 relative"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -440,7 +440,7 @@ const Services = () => {
             
             {/* Step 4 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6 relative"
+              className="glass-card p-6 relative"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.4 }}
@@ -468,12 +468,7 @@ const Services = () => {
       </section>
 
       {/* CTA Section */}
-      <section 
-        className="py-16"
-        style={{ 
-          background: `linear-gradient(135deg, ${colors.primary}, ${colors.accent})`,
-        }}
-      >
+      <section className="cta-glass py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center"
@@ -492,7 +487,7 @@ const Services = () => {
             
             <Link 
               to="/contact" 
-              className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md shadow-lg bg-white text-gray-800 hover:bg-gray-100 transition-all"
+              className="inline-flex items-center px-8 py-3 text-base btn-glass-light"
             >
               {t('services.cta.button', language)}
             </Link>

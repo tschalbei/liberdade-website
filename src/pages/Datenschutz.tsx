@@ -22,7 +22,7 @@ const Datenschutz = () => {
         <section 
           className="relative py-20"
           style={{ 
-            background: `linear-gradient(135deg, ${colors.primary}22, ${colors.accent}33)`,
+            background: 'transparent',
           }}
         >
           <div className="absolute inset-0 overflow-hidden">
@@ -34,7 +34,7 @@ const Datenschutz = () => {
           
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <motion.div 
-              className="text-center"
+              className="text-center glass-panel px-6 py-12 md:px-14 md:py-16 max-w-5xl mx-auto"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -51,7 +51,7 @@ const Datenschutz = () => {
         </section>
 
         {/* Content Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -65,7 +65,7 @@ const Datenschutz = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('datenschutz.overview.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p className="text-gray-700 leading-relaxed mb-4">
                       {t('datenschutz.overview.intro', language)}
                     </p>
@@ -77,7 +77,7 @@ const Datenschutz = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('datenschutz.responsible.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p className="mb-2">
                       <strong>Christian Sailer</strong><br />
                       Schöffengasse 21<br />
@@ -125,7 +125,7 @@ const Datenschutz = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('datenschutz.rights.title', language)}
                   </h2>
-                  <div className="bg-blue-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <ul className="space-y-2 text-gray-700">
                       <li>• {t('datenschutz.rights.access', language)}</li>
                       <li>• {t('datenschutz.rights.correction', language)}</li>
@@ -153,7 +153,7 @@ const Datenschutz = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('datenschutz.contact.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p className="text-gray-700 leading-relaxed">
                       {t('datenschutz.contact.text', language)}
                     </p>

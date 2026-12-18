@@ -112,7 +112,7 @@ const Moeglichkeiten = () => {
         <section 
           className="relative py-20"
           style={{ 
-            background: `linear-gradient(135deg, ${colors.primary}22, ${colors.accent}33)`,
+            background: 'transparent',
           }}
         >
           <div className="absolute inset-0 overflow-hidden">
@@ -124,7 +124,7 @@ const Moeglichkeiten = () => {
           
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <motion.div 
-              className="text-center"
+              className="text-center glass-panel px-6 py-12 md:px-14 md:py-16 max-w-5xl mx-auto"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -141,7 +141,7 @@ const Moeglichkeiten = () => {
         </section>
 
         {/* Introduction Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -157,7 +157,7 @@ const Moeglichkeiten = () => {
         </section>
 
         {/* Use Cases Grid */}
-        <section className="py-16 bg-gray-50">
+        <section className="py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {useCases.map((useCase, index) => (
@@ -166,7 +166,7 @@ const Moeglichkeiten = () => {
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="bg-white rounded-lg p-8 shadow-lg hover:shadow-xl transition-shadow"
+                  className="glass-card p-8 "
                 >
                   <div className="flex items-start space-x-4">
                     <div className="text-4xl mb-4">{useCase.icon}</div>
@@ -177,7 +177,7 @@ const Moeglichkeiten = () => {
                       <p className="text-gray-700 mb-4 leading-relaxed">
                         {t(useCase.descriptionKey, language)}
                       </p>
-                      <div className="bg-blue-50 p-3 rounded-lg">
+                      <div className="glass-soft p-3">
                         <p className="text-sm font-medium" style={{ color: colors.primary }}>
                           <strong>{language === 'de' ? 'Vorteil:' : 'Benefit:'}</strong> {t(useCase.benefitKey, language)}
                         </p>
@@ -191,7 +191,7 @@ const Moeglichkeiten = () => {
         </section>
 
         {/* Customization Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -209,12 +209,7 @@ const Moeglichkeiten = () => {
         </section>
 
         {/* CTA Section */}
-        <section 
-          className="py-20"
-          style={{ 
-            background: `linear-gradient(135deg, ${colors.primary}, ${colors.accent})`,
-          }}
-        >
+        <section className="cta-glass py-20">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -229,7 +224,7 @@ const Moeglichkeiten = () => {
               </p>
               <Link 
                 to="/contact" 
-                className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md shadow-lg bg-white text-gray-800 hover:bg-gray-100 transition-all"
+                className="inline-flex items-center px-8 py-3 text-base btn-glass-light"
               >
                 {t('moeglichkeiten.cta.button', language)}
               </Link>

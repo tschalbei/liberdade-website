@@ -22,7 +22,7 @@ const Impressum = () => {
         <section 
           className="relative py-20"
           style={{ 
-            background: `linear-gradient(135deg, ${colors.primary}22, ${colors.accent}33)`,
+            background: 'transparent',
           }}
         >
           <div className="absolute inset-0 overflow-hidden">
@@ -34,7 +34,7 @@ const Impressum = () => {
           
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <motion.div 
-              className="text-center"
+              className="text-center glass-panel px-6 py-12 md:px-14 md:py-16 max-w-5xl mx-auto"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -51,7 +51,7 @@ const Impressum = () => {
         </section>
 
         {/* Content Section */}
-        <section className="py-16 bg-white">
+        <section className="py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -65,7 +65,7 @@ const Impressum = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('impressum.company.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p className="mb-2">
                       <strong>liberdade freedom consulting</strong><br />
                       Schöffengasse 21<br />
@@ -82,7 +82,7 @@ const Impressum = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('impressum.contact.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p className="mb-2">
                       <strong>{t('impressum.contact.phone', language)}:</strong> 
                       <a href="tel:+4917026811111" className="text-blue-600 hover:underline ml-2">
@@ -103,7 +103,7 @@ const Impressum = () => {
                   <h2 className="text-2xl font-bold mb-4" style={{ color: colors.text.dark }}>
                     {t('impressum.vat.title', language)}
                   </h2>
-                  <div className="bg-gray-50 p-6 rounded-lg">
+                  <div className="glass-soft p-6">
                     <p>
                       {t('impressum.vat.description', language)}: DE339633825
                     </p>

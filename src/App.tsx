@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import './App.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import GlassBackdrop from './components/GlassBackdrop';
 import Home from './pages/Home';
 import Services from './pages/Services';
 import Moeglichkeiten from './pages/Moeglichkeiten';
@@ -28,6 +29,7 @@ function App() {
     <Router>
       <div className="App">
         <ScrollToTop />
+        <GlassBackdrop />
         <Navbar />
         <main>
           <Routes>

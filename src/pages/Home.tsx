@@ -53,14 +53,14 @@ const Home = () => {
       <div className="pt-16">
       {/* Hero Section */}
       <section 
-        className="relative h-screen flex items-center"
+        className="relative flex items-center mx-3 sm:mx-4 mt-4 rounded-[2rem] overflow-hidden shadow-2xl"
         style={{ 
           background: `linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.5))`,
           backgroundImage: `url('/images/ki_header.jpg')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundBlendMode: 'overlay',
-          minHeight: '600px'
+          minHeight: 'max(600px, calc(100vh - 7rem))'
         }}
       >
         <div className="absolute inset-0 overflow-hidden">
@@ -72,7 +72,7 @@ const Home = () => {
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
-            className="text-center md:text-left md:max-w-2xl"
+            className="text-center md:text-left md:max-w-2xl glass-dark p-8 md:p-12"
             initial="initial"
             animate="animate"
             variants={staggerContainer}
@@ -97,16 +97,14 @@ const Home = () => {
             >
               <Link 
                 to="/services" 
-                className="px-8 py-3 rounded-md text-white font-medium shadow-lg hover:shadow-xl transition-all"
-                style={{ backgroundColor: colors.primary }}
+                className="btn-gradient px-8 py-3"
               >
                 {t('home.hero.discoverServices', language)}
               </Link>
               
               <Link 
                 to="/appointment" 
-                className="px-8 py-3 rounded-md font-medium shadow-lg hover:shadow-xl transition-all"
-                style={{ backgroundColor: 'white', color: colors.primary }}
+                className="btn-glass px-8 py-3"
               >
                 {t('home.hero.scheduleAppointment', language)}
               </Link>
@@ -145,7 +143,7 @@ const Home = () => {
       </section>
 
       {/* Introduction Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <motion.div 
@@ -176,7 +174,7 @@ const Home = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className="rounded-lg overflow-hidden shadow-xl"
+              className="glass-frame"
             >
               <img 
                 src="/images/ki_visualization.png" 
@@ -189,7 +187,7 @@ const Home = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-16" style={{ backgroundColor: colors.background.lightGray }}>
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -210,7 +208,7 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Service 1 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -241,7 +239,7 @@ const Home = () => {
             
             {/* Service 2 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -272,7 +270,7 @@ const Home = () => {
             
             {/* Service 3 */}
             <motion.div 
-              className="bg-white rounded-lg shadow-lg overflow-hidden"
+              className="glass-card overflow-hidden"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -305,8 +303,7 @@ const Home = () => {
           <div className="text-center mt-12">
             <Link 
               to="/services" 
-              className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white hover:opacity-90 transition-all"
-              style={{ backgroundColor: colors.primary }}
+              className="btn-gradient px-7 py-3 text-base"
             >
               {t('home.services.viewAll', language)}
               <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
@@ -318,7 +315,7 @@ const Home = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -441,12 +438,7 @@ const Home = () => {
       </section>
 
       {/* CTA Section */}
-      <section 
-        className="py-16"
-        style={{ 
-          background: `linear-gradient(135deg, ${colors.primary}, ${colors.accent})`,
-        }}
-      >
+      <section className="cta-glass py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center"
@@ -465,7 +457,7 @@ const Home = () => {
             
             <Link 
               to="/contact" 
-              className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md shadow-lg bg-white text-gray-800 hover:bg-gray-100 transition-all"
+              className="inline-flex items-center px-8 py-3 text-base btn-glass-light"
             >
               {t('home.cta.button', language)}
             </Link>

@@ -59,7 +59,7 @@ const Appointment = () => {
       <section 
         className="relative py-20"
         style={{ 
-          background: `linear-gradient(135deg, ${colors.primary}22, ${colors.accent}33)`,
+          background: 'transparent',
         }}
       >
         <div className="absolute inset-0 overflow-hidden">
@@ -71,7 +71,7 @@ const Appointment = () => {
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div 
-            className="text-center"
+            className="text-center glass-panel px-6 py-12 md:px-14 md:py-16 max-w-5xl mx-auto"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -90,7 +90,7 @@ const Appointment = () => {
       </section>
 
       {/* TidyCal Integration Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -110,7 +110,7 @@ const Appointment = () => {
             </p>
           </motion.div>
           
-          <div className="bg-white rounded-lg shadow-xl overflow-hidden">
+          <div className="glass-card overflow-hidden">
             <div className="p-0 md:p-6">
               {/* TidyCal Inline Widget */}
               <div className="tidycal-embed" data-path="liberdade/45"></div>
@@ -120,7 +120,7 @@ const Appointment = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-16" style={{ backgroundColor: colors.background.lightGray }}>
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -136,7 +136,7 @@ const Appointment = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6"
+              className="glass-card p-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -163,7 +163,7 @@ const Appointment = () => {
             </motion.div>
             
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6"
+              className="glass-card p-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -190,7 +190,7 @@ const Appointment = () => {
             </motion.div>
             
             <motion.div 
-              className="bg-white rounded-lg shadow-lg p-6"
+              className="glass-card p-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -220,7 +220,7 @@ const Appointment = () => {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center mb-12"
@@ -303,12 +303,7 @@ const Appointment = () => {
       </section>
 
       {/* CTA Section */}
-      <section 
-        className="py-16"
-        style={{ 
-          background: `linear-gradient(135deg, ${colors.primary}, ${colors.accent})`,
-        }}
-      >
+      <section className="cta-glass py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div 
             className="text-center"
@@ -329,7 +324,7 @@ const Appointment = () => {
             
             <Link 
               to="/contact" 
-              className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-md shadow-lg bg-white text-gray-800 hover:bg-gray-100 transition-all"
+              className="inline-flex items-center px-8 py-3 text-base btn-glass-light"
             >
               {language === 'de' ? 'Kontakt aufnehmen' : 'Get in Touch'}
             </Link>
